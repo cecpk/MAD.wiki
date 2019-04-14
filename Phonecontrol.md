@@ -33,3 +33,11 @@ Use this panel to control the phone
 * Set GPS Coords (WS mode only!)
 * Send texts to phones
 * Save screenshot
+
+## Phone screen
+
+You could interact with the phone by clicking (click on screen) or swiping (click and hold while moving the mouse)
+
+## Statement of the author
+
+Use this tool for quit interaction with the phone. It´s not a full remote support tool. But better then using vnc or other non-free tools. Have fun with it!
