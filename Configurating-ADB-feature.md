@@ -1,3 +1,5 @@
+# Configuration
+
 ## Phone configuration
 
 - Enable remote ADB connection (for LAN)
