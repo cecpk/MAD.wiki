@@ -21,5 +21,6 @@ sudo apt-get install -y android-tools-adb android-tools-fastboot`
 
 > ToDo: installation and configuration howto
 
-![ADB-MAD-local_Server]([[wiki/MAD_ADB-localServer.png]])
 
+
+![wiki/MAD_ADB-localServer.png](gdf)
