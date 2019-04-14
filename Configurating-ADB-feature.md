@@ -6,7 +6,7 @@
 
 ## Server configuration
 
-connect phones with `adb connect _ip-of-phone_`
+connect phones with `adb connect *ip-of-phone*`
 
 ## MAD configuration
 
