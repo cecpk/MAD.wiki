@@ -11,6 +11,16 @@ Follow features are available:
 
 **Not working: set GPS coords**
 
+## Pro / Cons
+
+### Pro
+* Quick remote support for phones
+* Checking the phone status better then status page on MADmin
+
+### Cons
+* Technically slower due to Python, mitigated by no daemon.
+* Only one command per device at a time.
+
 ## Setting up the ADB feature
 
 You need a local installed Server (like a raspi) or you could use your existing instance from MAD. Install the adb package and activate it.
