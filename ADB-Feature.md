@@ -28,7 +28,7 @@ Installation for raspi:
 You need a port forwarding at your local router to get a ADB connection from the MAD VPS.
 Default Port: 5037
 
-![MAD_ADB-localServer](images/MAD_ADB-localServer.png)
+![MAD_ADB_VPS-localServer](images/MAD_ADB_VPS-localServer.png)
 
 **config.ini**
 
