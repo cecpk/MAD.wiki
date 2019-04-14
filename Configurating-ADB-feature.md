@@ -10,6 +10,6 @@ connect phones with `adb connect <<-ip-of-phone`
 
 ## MAD configuration
 
-_Device-Configuration_ --> choose ADB Device and save
+_Device-Configuration_ --> choose ADB device and save
 
 ![MAD_ADB_MADmin-Device](images/MAD_ADB_MADmin-Device.png)
