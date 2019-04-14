@@ -23,4 +23,4 @@ sudo apt-get install -y android-tools-adb android-tools-fastboot`
 
 
 
-![asd](wiki/MAD_ADB-localServer.png)
+![asd](wiki_images/MAD_ADB-localServer.png)
