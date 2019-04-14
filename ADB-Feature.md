@@ -16,11 +16,10 @@ Follow features are available:
 You need a local installed Server (like a raspi) or you could use your existing instance from MAD. Install the adb package and activate it.
 
 Installation for raspi:
-`sudo apt-get update
-sudo apt-get install -y android-tools-adb android-tools-fastboot`
+
+`sudo apt-get update`
+
+`sudo apt-get install -y android-tools-adb android-tools-fastboot`
 
 > ToDo: installation and configuration howto
 
-
-
-![asd](images/MAD_ADB-localServer.png)
