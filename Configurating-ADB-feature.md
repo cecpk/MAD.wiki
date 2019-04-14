@@ -10,6 +10,8 @@
 
 connect phones with `adb connect *ip-of-phone*`
 
+> ToDo: reconnect lost phones automatically?
+
 ## MAD configuration
 
 _Device-Configuration_ --> choose ADB device and save
