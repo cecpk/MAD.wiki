@@ -1,4 +1,4 @@
-# Using ADB for MAD (MADmin Phonecontrol)
+# ADB for MAD (MADmin Phonecontrol)
 
 ## Why?
 
@@ -23,7 +23,7 @@ Installation for raspi:
 
 > ToDo: installation and configuration howto
 
-### Installation: VPS with MAD - local Server
+## Installation: VPS with MAD - local Server
 
 You need a port forwarding at your local router to get a ADB connection from the MAD VPS.
 Default Port: 5037
@@ -39,7 +39,7 @@ Default Port: 5037
 `#adb_server_port:                      # Port of ADB server (Default: 5037)`
 
 
-### Installation: local Server with MAD
+## Installation: local Server with MAD
 
 
 ![MAD_ADB-localServer](images/MAD_ADB-localServer.png)
